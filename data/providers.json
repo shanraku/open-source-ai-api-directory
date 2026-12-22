@@ -732,5 +732,24 @@
     "source_url": "https://docs.z.ai/",
     "status_url": "",
     "reviewed": "2026-11-20"
+  },
+  {
+    "id": "vooqi",
+    "name": "Vooqi (伍六七API)",
+    "type": "hosted-api",
+    "type_label": "API gateway",
+    "access": "paid",
+    "access_label": "Prepaid usage · verify current terms",
+    "summary": "Hosted multi-model API gateway with public integration documentation for text, coding and image workflows. Verify current models, group-specific access and pricing in the provider console before use.",
+    "capabilities": [
+      "OpenAI-compatible API",
+      "Text",
+      "Images"
+    ],
+    "models": [],
+    "docs_url": "https://vooqi.xyz/docs/",
+    "source_url": "https://vooqi.xyz/docs/guide.md",
+    "status_url": "",
+    "reviewed": "2026-12-22"
   }
 ]
